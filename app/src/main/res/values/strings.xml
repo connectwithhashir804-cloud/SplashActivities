@@ -1,0 +1,8 @@
+
+<resources>
+    <string name="app_name">Common Screens App</string>
+    <string name="welcome">Welcome to Common Screens</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="dashboard">Dashboard</string>
+</resources>
